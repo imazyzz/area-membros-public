@@ -1,0 +1,1380 @@
+[
+  {
+    "slug": "modulo-01",
+    "position": 1,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 01"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m01.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 01"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-01.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/Aula 1.03 - Exemplo com espacos.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 1.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-01-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-02",
+    "position": 2,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 02"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m02.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 02"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-02.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 2.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-02-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-03",
+    "position": 3,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 03"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m03.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 03"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-03.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 3.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-03-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-04",
+    "position": 4,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 04"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m04.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 04"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-04.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 4.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-04-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-05",
+    "position": 5,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 05"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m05.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 05"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-05.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 5.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-05-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-06",
+    "position": 6,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 06"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m06.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 06"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-06.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 6.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-06-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-07",
+    "position": 7,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 07"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m07.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 07"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-07.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 7.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-07-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-08",
+    "position": 8,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 08"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m08.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 08"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-08.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 8.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-08-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-09",
+    "position": 9,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 09"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m09.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 09"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-09.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 9.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-09-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-10",
+    "position": 10,
+    "kind": "standard",
+    "title": {
+      "pt-BR": "Módulo 10"
+    },
+    "description": {},
+    "coverKey": "produto-base/covers/m10.webp",
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 10"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-10.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 10.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-10-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "modulo-11",
+    "position": 11,
+    "kind": "monthly",
+    "title": {
+      "pt-BR": "Módulo 11"
+    },
+    "description": {},
+    "coverKey": null,
+    "releasedAt": "2026-10-01T00:00:00Z",
+    "offerable": null,
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Módulo 11"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/modulo-11.pdf"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.01"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-01.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.02"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-02.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.03"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-03.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.04"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-04.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.05"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-05.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.06"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-06.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.07"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-07.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.08"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-08.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.09"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-09.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Aula 11.10"
+        },
+        "r2Key": "produto-base/pt-BR/audio/modulo-11-10.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "material-extra",
+    "position": 12,
+    "kind": "bonus",
+    "dripDays": 8,
+    "title": {
+      "pt-BR": "Material extra"
+    },
+    "description": {},
+    "coverKey": null,
+    "offerable": "principal",
+    "items": [
+      {
+        "position": 0,
+        "type": "pdf",
+        "title": {
+          "pt-BR": "Material extra"
+        },
+        "r2Key": "produto-base/pt-BR/pdf/material-extra.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "trilha-pratica",
+    "position": 13,
+    "kind": "trail",
+    "title": {
+      "pt-BR": "Trilha de prática"
+    },
+    "description": {},
+    "coverKey": null,
+    "offerable": "trilha",
+    "items": [
+      {
+        "position": 0,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 1"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 1."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-01.mp3"
+      },
+      {
+        "position": 1,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 2"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 2."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-02.mp3"
+      },
+      {
+        "position": 2,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 3"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 3."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-03.mp3"
+      },
+      {
+        "position": 3,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 4"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 4."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-04.mp3"
+      },
+      {
+        "position": 4,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 5"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 5."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-05.mp3"
+      },
+      {
+        "position": 5,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 6"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 6."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-06.mp3"
+      },
+      {
+        "position": 6,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 7"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 7."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-07.mp3"
+      },
+      {
+        "position": 7,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 8"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 8."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-08.mp3"
+      },
+      {
+        "position": 8,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 9"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 9."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-09.mp3"
+      },
+      {
+        "position": 9,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 10"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 10."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-10.mp3"
+      },
+      {
+        "position": 10,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 11"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 11."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-11.mp3"
+      },
+      {
+        "position": 11,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 12"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 12."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-12.mp3"
+      },
+      {
+        "position": 12,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 13"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 13."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-13.mp3"
+      },
+      {
+        "position": 13,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 14"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 14."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-14.mp3"
+      },
+      {
+        "position": 14,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 15"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 15."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-15.mp3"
+      },
+      {
+        "position": 15,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 16"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 16."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-16.mp3"
+      },
+      {
+        "position": 16,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 17"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 17."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-17.mp3"
+      },
+      {
+        "position": 17,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 18"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 18."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-18.mp3"
+      },
+      {
+        "position": 18,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 19"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 19."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-19.mp3"
+      },
+      {
+        "position": 19,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 20"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 20."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-20.mp3"
+      },
+      {
+        "position": 20,
+        "type": "audio",
+        "title": {
+          "pt-BR": "Etapa 21"
+        },
+        "body": {
+          "pt-BR": "Registre o que aprendeu na etapa 21."
+        },
+        "r2Key": "produto-base/pt-BR/audio/trilha-pratica-21.mp3"
+      }
+    ]
+  }
+]

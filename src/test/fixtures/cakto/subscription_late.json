@@ -1,0 +1,44 @@
+{
+  "secret": "x",
+  "event": "subscription_late",
+  "data": {
+    "id": "ord-3",
+    "refId": "ref1",
+    "status": "paid",
+    "offer_type": "main",
+    "parent_order": "",
+    "amount": null,
+    "baseAmount": 47,
+    "currency": "BRL",
+    "customer": {
+      "id": "c1",
+      "name": "Maria Souza",
+      "email": "Maria@Example.test ",
+      "phone": "5511999990000"
+    },
+    "product": {
+      "id": "p1",
+      "short_id": "prod1",
+      "name": "Trilha",
+      "type": "unique"
+    },
+    "offer": {
+      "id": "demo001",
+      "name": "Trilha",
+      "price": 37,
+      "currency": "BRL"
+    },
+    "subscription": {
+      "id": "sub-1",
+      "status": "past_due",
+      "next_payment_date": "2026-12-01T12:00:00.000Z",
+      "recurrence_period": 30
+    },
+    "subscription_period": 2,
+    "createdAt": "2026-11-01T12:00:00.000Z",
+    "paidAt": null,
+    "refundedAt": null,
+    "chargedbackAt": null,
+    "canceledAt": null
+  }
+}

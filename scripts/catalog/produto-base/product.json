@@ -1,0 +1,29 @@
+{
+  "slug": "produto-base",
+  "name": "Produto Base",
+  "hosts": [],
+  "emailFrom": null,
+  "offerables": [
+    {
+      "slug": "principal",
+      "name": "Produto Base",
+      "kind": "main",
+      "dependsOn": null,
+      "grantsMonthly": false
+    },
+    {
+      "slug": "trilha",
+      "name": "Trilha de prática",
+      "kind": "upsell",
+      "dependsOn": "principal",
+      "grantsMonthly": false
+    },
+    {
+      "slug": "modulo-do-mes",
+      "name": "Módulo do Mês",
+      "kind": "subscription",
+      "dependsOn": "principal",
+      "grantsMonthly": true
+    }
+  ]
+}

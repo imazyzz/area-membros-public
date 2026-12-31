@@ -1,0 +1,19 @@
+{
+  "secret": "x",
+  "event": "checkout_abandonment",
+  "data": {
+    "offer": {
+      "id": "demo001",
+      "name": "Trilha"
+    },
+    "product": {
+      "id": "p1",
+      "name": "Trilha"
+    },
+    "customerName": "Joao",
+    "customerEmail": "joao@example.test",
+    "customerCellphone": "5511",
+    "checkoutUrl": "https://pay.cakto.com.br/demo001",
+    "createdAt": "2026-11-02T08:00:00.000Z"
+  }
+}

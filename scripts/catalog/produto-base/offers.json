@@ -1,0 +1,26 @@
+{
+  "orderBumps": [],
+  "gatewayOffers": [
+    {
+      "gateway": "cakto",
+      "externalOfferId": "demo001",
+      "offerable": "principal",
+      "locale": "pt-BR",
+      "checkoutUrl": "https://checkout.example.com/oferta_1"
+    },
+    {
+      "gateway": "cakto",
+      "externalOfferId": "demo002",
+      "offerable": "trilha",
+      "locale": "pt-BR",
+      "checkoutUrl": "https://checkout.example.com/oferta_2"
+    },
+    {
+      "gateway": "cakto",
+      "externalOfferId": "demo003",
+      "offerable": "modulo-do-mes",
+      "locale": "pt-BR",
+      "checkoutUrl": "https://checkout.example.com/oferta_3"
+    }
+  ]
+}

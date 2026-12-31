@@ -1,0 +1,2 @@
+CREATE INDEX "mcp_mutation_created_idx" ON "mcp_mutation" USING btree ("created_at");--> statement-breakpoint
+CREATE INDEX "mcp_asset_upload_expires_idx" ON "mcp_asset_upload" USING btree ("expires_at");

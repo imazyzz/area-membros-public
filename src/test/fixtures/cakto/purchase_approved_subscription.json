@@ -1,0 +1,44 @@
+{
+  "secret": "x",
+  "event": "purchase_approved",
+  "data": {
+    "id": "ord-3",
+    "refId": "ref1",
+    "status": "paid",
+    "offer_type": "main",
+    "parent_order": "",
+    "amount": 47,
+    "baseAmount": 47,
+    "currency": "BRL",
+    "customer": {
+      "id": "c1",
+      "name": "Maria Souza",
+      "email": "Maria@Example.test ",
+      "phone": "5511999990000"
+    },
+    "product": {
+      "id": "p1",
+      "short_id": "prod1",
+      "name": "Trilha",
+      "type": "unique"
+    },
+    "offer": {
+      "id": "demo003",
+      "name": "Módulo do Mês",
+      "price": 47,
+      "currency": "BRL"
+    },
+    "subscription": {
+      "id": "sub-1",
+      "status": "active",
+      "next_payment_date": "2026-12-01T12:00:00.000Z",
+      "recurrence_period": 30
+    },
+    "subscription_period": 1,
+    "createdAt": "2026-11-01T12:00:00.000Z",
+    "paidAt": "2026-11-01T12:01:00.000Z",
+    "refundedAt": null,
+    "chargedbackAt": null,
+    "canceledAt": null
+  }
+}

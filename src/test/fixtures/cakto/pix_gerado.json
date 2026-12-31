@@ -1,0 +1,39 @@
+{
+  "secret": "x",
+  "event": "pix_gerado",
+  "data": {
+    "id": "ord-1",
+    "refId": "ref1",
+    "status": "waiting_payment",
+    "offer_type": "main",
+    "parent_order": "",
+    "amount": 37,
+    "baseAmount": 37,
+    "currency": "BRL",
+    "customer": {
+      "id": "c1",
+      "name": "Maria Souza",
+      "email": "Maria@Example.test ",
+      "phone": "5511999990000"
+    },
+    "product": {
+      "id": "p1",
+      "short_id": "prod1",
+      "name": "Trilha",
+      "type": "unique"
+    },
+    "offer": {
+      "id": "demo001",
+      "name": "Trilha",
+      "price": 37,
+      "currency": "BRL"
+    },
+    "subscription": null,
+    "subscription_period": null,
+    "createdAt": "2026-11-01T12:00:00.000Z",
+    "paidAt": null,
+    "refundedAt": null,
+    "chargedbackAt": null,
+    "canceledAt": null
+  }
+}

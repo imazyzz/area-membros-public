@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* --accent, --bg, --surface, --fg are set per product by the root layout. */
+@theme inline {
+  --color-accent: var(--accent);
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-foreground: var(--fg);
+  --font-heading: var(--font-heading);
+  --font-sans: var(--font-body);
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+/* Busy feedback: any button with aria-busy="true" (SubmitButton, ActionButton) shows a spinner before its label. */
+button[aria-busy="true"] {
+  cursor: progress;
+  opacity: 1;
+}
+button[aria-busy="true"]::before {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  margin-inline-end: 0.375em;
+  vertical-align: -0.125em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 9999px;
+  animation: busy-spin 0.7s linear infinite;
+}
+@keyframes busy-spin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  button[aria-busy="true"]::before { animation-duration: 2s; }
+}
